@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "ChessPlay",
+    "slug": "ChessPlay",
+    "scheme": "chessplay",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.jorge.chessplay"
+    },
+    "ios": {
+      "bundleIdentifier": "com.jorge.chessplay"
+    },
+    "edgeToEdgeEnabled": true,
+    "extra": {
+      "eas": {
+        "projectId": "6c423f32-6041-48f9-a796-40310ae9c93d"
+      }
+    }
+  },
+  "web": {
+    "favicon": "./assets/favicon.png"
+  },
+  "extra": {
+    
+    "eas": {
+      "projectId": "6c423f32-6041-48f9-a796-40310ae9c93d"
+    },
+    "extra": {
+      "expoClientId": "107851303661-4fikkpjeeq7dfe9jhkcjqh6sk7hrou00.apps.googleusercontent.com",       
+      "expoRedirectUri": "https://auth.expo.io/@jorgesoots/chessplay"
+    }
+
+  }
+}
